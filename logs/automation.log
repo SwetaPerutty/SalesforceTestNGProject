@@ -1,0 +1,10 @@
+2026-04-22 09:31:17 [INFO ] Utils.info:112 - [TestNG] Running:
+  /Users/swetaperutty/Library/Caches/JetBrains/IntelliJIdea2025.3/temp-testng-customsuite.xml
+
+2026-04-22 09:31:17 [INFO ] CreateOpportunityTest.setup:27 - Starting test execution: CreateOpportunityTest
+2026-04-22 09:31:24 [INFO ] CreateOpportunityTest.openBrowser:53 - chrome browser launched successfully.
+2026-04-22 09:31:24 [INFO ] Base_SFBase.logInSalesForceNoAuth:56 - Logged in to Salesforce - Developer Edition
+2026-04-22 09:31:28 [INFO ] TestUtils.click:51 - Clicked on: Opportunities Tab
+2026-04-22 09:31:28 [INFO ] TestUtils.validatePageTitle:342 - Page title successfully verified as: Opportunities: Home ~ Salesforce - Developer Edition
+2026-04-22 09:31:28 [INFO ] CreateOpportunityTest.validateOpportunitiesDropdown:44 - Test Case Passed: Dropdown options match expected values
+2026-04-22 09:31:29 [INFO ] CreateOpportunityTest.closeBrowser:67 - Browser closed successfully.
